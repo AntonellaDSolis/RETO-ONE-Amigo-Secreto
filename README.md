@@ -43,4 +43,5 @@ Aplicación web que realiza un sorteo entre nombres de personas que se ingresa a
 **Antonella Daiana Solis**
 
 - GitHub: https://github.com/AntonellaDSolis
+
 - LinkedIn: https://www.linkedin.com/in/antonella-d-solis/
